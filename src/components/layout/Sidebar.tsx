@@ -1,6 +1,7 @@
 import { 
   LayoutDashboard, 
   Package, 
+  FolderTree,
   ShoppingCart, 
   Users, 
   LineChart, 
@@ -20,6 +21,7 @@ export function Sidebar({ isOpen, setIsOpen }: SidebarProps) {
   const navItems = [
     { icon: LayoutDashboard, label: 'Dashboard', path: '/dashboard' },
     { icon: Package, label: 'Products', path: '/products' },
+    { icon: FolderTree, label: 'Categories', path: '/categories' },
     { icon: ShoppingCart, label: 'Orders', path: '/orders' },
     { icon: Users, label: 'Customers', path: '/customers' },
     { icon: LineChart, label: 'Analytics', path: '/analytics' },
